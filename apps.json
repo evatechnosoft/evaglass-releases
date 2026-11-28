@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-26T15:22:44Z",
+  "updated": "2026-11-28T18:56:59Z",
   "apps": [
     {
       "id": "evaitec-ota-tv",
@@ -150,18 +150,18 @@
     {
       "id": "netmovies-phone",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 996,
+      "versionCode": 998,
       "name": "NetMovies",
       "tagline": "Televizyonu telefondan sür: ara, seç, TV'de başlat.",
       "platform": "phone",
       "icon": "assets/netmovies-phone.svg",
       "screenshots": [],
-      "version": "0.9.96",
-      "releaseDate": "2026-11-22",
+      "version": "0.9.98",
+      "releaseDate": "2026-11-28",
       "sizeBytes": 9052390,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.9.96/netmovies-tv-0.9.96.apk",
-      "sha256": "e6742784da79e5767fbd083d3cd5158c06f05adac65a4fa3770b7a499eb94005",
-      "notes": "Oynatıcı sadeleşti: ön izleme, Ayarlar/Bölümler/Önizleme hapları ve etiket kalktı; filmde Açılışı atla çıkmaz",
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.9.98/netmovies-tv-0.9.98.apk",
+      "sha256": "b33ec829cdec78bd60aa3b1245f9193e1ecb4d12790d4f0a06018d754be3e6c6",
+      "notes": "Ses sekmesinde codec ve kanal düzeni (AAC 2.0, Dolby 5.1)",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-phone.apk"
       ]
@@ -169,18 +169,18 @@
     {
       "id": "netmovies-tv",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 996,
+      "versionCode": 998,
       "name": "NetMovies",
       "tagline": "Ev ağındaki NetMovies sunucusunu televizyonda izleyin.",
       "platform": "tv",
       "icon": "assets/netmovies-tv.svg",
       "screenshots": [],
-      "version": "0.9.96",
-      "releaseDate": "2026-11-22",
+      "version": "0.9.98",
+      "releaseDate": "2026-11-28",
       "sizeBytes": 9052390,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.9.96/netmovies-tv-0.9.96.apk",
-      "sha256": "e6742784da79e5767fbd083d3cd5158c06f05adac65a4fa3770b7a499eb94005",
-      "notes": "Oynatıcı sadeleşti: ön izleme, Ayarlar/Bölümler/Önizleme hapları ve etiket kalktı; filmde Açılışı atla çıkmaz",
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.9.98/netmovies-tv-0.9.98.apk",
+      "sha256": "b33ec829cdec78bd60aa3b1245f9193e1ecb4d12790d4f0a06018d754be3e6c6",
+      "notes": "Ses sekmesinde codec ve kanal düzeni (AAC 2.0, Dolby 5.1)",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-tv.apk"
       ]
