@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T09:01:44Z",
+  "updated": "2026-11-29T10:06:26Z",
   "apps": [
     {
       "id": "evaitec-ota-tv",
@@ -150,18 +150,18 @@
     {
       "id": "netmovies-phone",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 999,
+      "versionCode": 1000,
       "name": "NetMovies",
       "tagline": "Televizyonu telefondan sür: ara, seç, TV'de başlat.",
       "platform": "phone",
       "icon": "assets/netmovies-phone.svg",
       "screenshots": [],
-      "version": "0.9.99",
+      "version": "0.10.0",
       "releaseDate": "2026-11-29",
       "sizeBytes": 9052390,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.9.99/netmovies-tv-0.9.99.apk",
-      "sha256": "e6f0db11a3df34129aba97d6cff809116c1453b60cfd6e07742c60b8c45feccf",
-      "notes": "Otomatik atla ayarı; 2 bölüm sonra Hâlâ izliyor musun",
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.0/netmovies-tv-0.10.0.apk",
+      "sha256": "b2f5214fecfd728fd8397ce01a7166a7949d4853e0434b10248bc60fcc73a60b",
+      "notes": "Arama ekranında Türkçe sesli arama",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-phone.apk"
       ]
@@ -169,18 +169,18 @@
     {
       "id": "netmovies-tv",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 999,
+      "versionCode": 1000,
       "name": "NetMovies",
       "tagline": "Ev ağındaki NetMovies sunucusunu televizyonda izleyin.",
       "platform": "tv",
       "icon": "assets/netmovies-tv.svg",
       "screenshots": [],
-      "version": "0.9.99",
+      "version": "0.10.0",
       "releaseDate": "2026-11-29",
       "sizeBytes": 9052390,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.9.99/netmovies-tv-0.9.99.apk",
-      "sha256": "e6f0db11a3df34129aba97d6cff809116c1453b60cfd6e07742c60b8c45feccf",
-      "notes": "Otomatik atla ayarı; 2 bölüm sonra Hâlâ izliyor musun",
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.0/netmovies-tv-0.10.0.apk",
+      "sha256": "b2f5214fecfd728fd8397ce01a7166a7949d4853e0434b10248bc60fcc73a60b",
+      "notes": "Arama ekranında Türkçe sesli arama",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-tv.apk"
       ]
