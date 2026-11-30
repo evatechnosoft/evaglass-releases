@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T20:29:13Z",
+  "updated": "2026-11-30T08:50:40Z",
   "apps": [
     {
       "id": "evaitec-ota-tv",
@@ -150,18 +150,18 @@
     {
       "id": "netmovies-phone",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1003,
+      "versionCode": 1004,
       "name": "NetMovies",
       "tagline": "Televizyonu telefondan sür: ara, seç, TV'de başlat.",
       "platform": "phone",
       "icon": "assets/netmovies-phone.svg",
       "screenshots": [],
-      "version": "0.10.3",
-      "releaseDate": "2026-11-29",
-      "sizeBytes": 9071427,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.3/netmovies-tv-0.10.3.apk",
-      "sha256": "0e692f1bd3bebafed88ef6766d882be619be044eefcbb93ce92ea8629288e48b",
-      "notes": "Widget 4x4 varsayılan, ince üst çubuklar",
+      "version": "0.10.4",
+      "releaseDate": "2026-11-30",
+      "sizeBytes": 9072298,
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.4/netmovies-tv-0.10.4.apk",
+      "sha256": "664ac3eecc9a686287a6d4dbb605c9ebab2f601a45dbee82705c9982cd98805c",
+      "notes": "Ağ imleci: telefon padi TV ekranında imleç (Bluetooth gerekmez)",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-phone.apk"
       ]
@@ -169,18 +169,18 @@
     {
       "id": "netmovies-tv",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1003,
+      "versionCode": 1004,
       "name": "NetMovies",
       "tagline": "Ev ağındaki NetMovies sunucusunu televizyonda izleyin.",
       "platform": "tv",
       "icon": "assets/netmovies-tv.svg",
       "screenshots": [],
-      "version": "0.10.3",
-      "releaseDate": "2026-11-29",
-      "sizeBytes": 9071427,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.3/netmovies-tv-0.10.3.apk",
-      "sha256": "0e692f1bd3bebafed88ef6766d882be619be044eefcbb93ce92ea8629288e48b",
-      "notes": "Widget 4x4 varsayılan, ince üst çubuklar",
+      "version": "0.10.4",
+      "releaseDate": "2026-11-30",
+      "sizeBytes": 9072298,
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.4/netmovies-tv-0.10.4.apk",
+      "sha256": "664ac3eecc9a686287a6d4dbb605c9ebab2f601a45dbee82705c9982cd98805c",
+      "notes": "Ağ imleci: telefon padi TV ekranında imleç (Bluetooth gerekmez)",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-tv.apk"
       ]
