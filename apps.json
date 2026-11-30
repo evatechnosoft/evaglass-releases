@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T08:50:40Z",
+  "updated": "2026-11-30T20:30:14Z",
   "apps": [
     {
       "id": "evaitec-ota-tv",
@@ -150,18 +150,18 @@
     {
       "id": "netmovies-phone",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1004,
+      "versionCode": 1008,
       "name": "NetMovies",
       "tagline": "Televizyonu telefondan sür: ara, seç, TV'de başlat.",
       "platform": "phone",
       "icon": "assets/netmovies-phone.svg",
       "screenshots": [],
-      "version": "0.10.4",
+      "version": "0.10.8",
       "releaseDate": "2026-11-30",
       "sizeBytes": 9072298,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.4/netmovies-tv-0.10.4.apk",
-      "sha256": "664ac3eecc9a686287a6d4dbb605c9ebab2f601a45dbee82705c9982cd98805c",
-      "notes": "Ağ imleci: telefon padi TV ekranında imleç (Bluetooth gerekmez)",
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.8/netmovies-tv-0.10.8.apk",
+      "sha256": "c7333fc6b5066dc2e5a6175a3c2cf9f7bbcc990a24c2f7e1aa7e4a7972db3dfe",
+      "notes": "Düzeltme: Diyalog ses işlemcisi bazı yayınlarda oynatmayı açtırmıyordu (Kaynak açılamadı).",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-phone.apk"
       ]
@@ -169,18 +169,18 @@
     {
       "id": "netmovies-tv",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1004,
+      "versionCode": 1008,
       "name": "NetMovies",
       "tagline": "Ev ağındaki NetMovies sunucusunu televizyonda izleyin.",
       "platform": "tv",
       "icon": "assets/netmovies-tv.svg",
       "screenshots": [],
-      "version": "0.10.4",
+      "version": "0.10.8",
       "releaseDate": "2026-11-30",
       "sizeBytes": 9072298,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.4/netmovies-tv-0.10.4.apk",
-      "sha256": "664ac3eecc9a686287a6d4dbb605c9ebab2f601a45dbee82705c9982cd98805c",
-      "notes": "Ağ imleci: telefon padi TV ekranında imleç (Bluetooth gerekmez)",
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.8/netmovies-tv-0.10.8.apk",
+      "sha256": "c7333fc6b5066dc2e5a6175a3c2cf9f7bbcc990a24c2f7e1aa7e4a7972db3dfe",
+      "notes": "Düzeltme: Diyalog ses işlemcisi bazı yayınlarda oynatmayı açtırmıyordu (Kaynak açılamadı).",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-tv.apk"
       ]
