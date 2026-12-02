@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T07:01:31Z",
+  "updated": "2026-12-01T18:40:03Z",
   "apps": [
     {
       "id": "evaitec-ota-tv",
@@ -150,18 +150,18 @@
     {
       "id": "netmovies-phone",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1009,
+      "versionCode": 1010,
       "name": "NetMovies",
       "tagline": "Televizyonu telefondan sür: ara, seç, TV'de başlat.",
       "platform": "phone",
       "icon": "assets/netmovies-phone.svg",
       "screenshots": [],
-      "version": "0.10.9",
+      "version": "0.10.10",
       "releaseDate": "2026-12-01",
-      "sizeBytes": 9090657,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.9/netmovies-tv-0.10.9.apk",
-      "sha256": "dc7315ad25266524f228a3b5ac2d0cdacb6797b337f97bf165803ec70dfbef57",
-      "notes": "İmleç küçüldü; telefondaki fare panelinden 4 stil (küçük ok, büyük ok, nokta, halka); imleç akıcı kayıyor.",
+      "sizeBytes": 9090653,
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.10/netmovies-tv-0.10.10.apk",
+      "sha256": "b09484c470775001f7c55c488b5fd040d68beff4597496e1ffafc0a996d16713",
+      "notes": "Fare paneli: kenarda tut = imleç devam eder ve hızlanır; sağda kaydırma çubuğu",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-phone.apk"
       ]
@@ -169,18 +169,18 @@
     {
       "id": "netmovies-tv",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1009,
+      "versionCode": 1010,
       "name": "NetMovies",
       "tagline": "Ev ağındaki NetMovies sunucusunu televizyonda izleyin.",
       "platform": "tv",
       "icon": "assets/netmovies-tv.svg",
       "screenshots": [],
-      "version": "0.10.9",
+      "version": "0.10.10",
       "releaseDate": "2026-12-01",
-      "sizeBytes": 9090657,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.9/netmovies-tv-0.10.9.apk",
-      "sha256": "dc7315ad25266524f228a3b5ac2d0cdacb6797b337f97bf165803ec70dfbef57",
-      "notes": "İmleç küçüldü; telefondaki fare panelinden 4 stil (küçük ok, büyük ok, nokta, halka); imleç akıcı kayıyor.",
+      "sizeBytes": 9090653,
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.10/netmovies-tv-0.10.10.apk",
+      "sha256": "b09484c470775001f7c55c488b5fd040d68beff4597496e1ffafc0a996d16713",
+      "notes": "Fare paneli: kenarda tut = imleç devam eder ve hızlanır; sağda kaydırma çubuğu",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-tv.apk"
       ]
