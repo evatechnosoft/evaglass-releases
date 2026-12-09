@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T10:44:31Z",
+  "updated": "2026-12-09T21:11:05Z",
   "apps": [
     {
       "id": "evaitec-ota-tv",
@@ -150,18 +150,18 @@
     {
       "id": "netmovies-phone",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1014,
+      "versionCode": 1026,
       "name": "NetMovies",
       "tagline": "Televizyonu telefondan sür: ara, seç, TV'de başlat.",
       "platform": "phone",
       "icon": "assets/netmovies-phone.svg",
       "screenshots": [],
-      "version": "0.10.14",
-      "releaseDate": "2026-12-08",
-      "sizeBytes": 9107037,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.14/netmovies-tv-0.10.14.apk",
-      "sha256": "b1add390b289a6f164a8022e8fac54fc67781b1e284a9465bcbe4c728705d907",
-      "notes": "0.10.14: Android 9da her oynatmada cokme duzeltildi (isHardwareAccelerated API 29 korumasi)",
+      "version": "0.10.26",
+      "releaseDate": "2026-12-09",
+      "sizeBytes": 9172825,
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.26/netmovies-tv-0.10.26.apk",
+      "sha256": "3fd20f7f89a3f6199be29e1d19bf3e67bdfd648b08998ad55fbe60bf00ada450",
+      "notes": "0.10.26: uygulamadan çıkınca ses durur",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-phone.apk"
       ]
@@ -169,18 +169,18 @@
     {
       "id": "netmovies-tv",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1014,
+      "versionCode": 1026,
       "name": "NetMovies",
       "tagline": "Ev ağındaki NetMovies sunucusunu televizyonda izleyin.",
       "platform": "tv",
       "icon": "assets/netmovies-tv.svg",
       "screenshots": [],
-      "version": "0.10.14",
-      "releaseDate": "2026-12-08",
-      "sizeBytes": 9107037,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.14/netmovies-tv-0.10.14.apk",
-      "sha256": "b1add390b289a6f164a8022e8fac54fc67781b1e284a9465bcbe4c728705d907",
-      "notes": "0.10.14: Android 9da her oynatmada cokme duzeltildi (isHardwareAccelerated API 29 korumasi)",
+      "version": "0.10.26",
+      "releaseDate": "2026-12-09",
+      "sizeBytes": 9172825,
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.26/netmovies-tv-0.10.26.apk",
+      "sha256": "3fd20f7f89a3f6199be29e1d19bf3e67bdfd648b08998ad55fbe60bf00ada450",
+      "notes": "0.10.26: uygulamadan çıkınca ses durur",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-tv.apk"
       ]
