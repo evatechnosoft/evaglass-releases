@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T21:11:05Z",
+  "updated": "2026-12-10T05:49:52Z",
   "apps": [
     {
       "id": "evaitec-ota-tv",
@@ -150,18 +150,18 @@
     {
       "id": "netmovies-phone",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1026,
+      "versionCode": 1027,
       "name": "NetMovies",
       "tagline": "Televizyonu telefondan sür: ara, seç, TV'de başlat.",
       "platform": "phone",
       "icon": "assets/netmovies-phone.svg",
       "screenshots": [],
-      "version": "0.10.26",
-      "releaseDate": "2026-12-09",
-      "sizeBytes": 9172825,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.26/netmovies-tv-0.10.26.apk",
-      "sha256": "3fd20f7f89a3f6199be29e1d19bf3e67bdfd648b08998ad55fbe60bf00ada450",
-      "notes": "0.10.26: uygulamadan çıkınca ses durur",
+      "version": "0.10.27",
+      "releaseDate": "2026-12-10",
+      "sizeBytes": 9173951,
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.27/netmovies-tv-0.10.27.apk",
+      "sha256": "d5498f9ae5e36ef470f0c7caca1d377ab1a03a504b2caa0b86b2dda3ac8f825f",
+      "notes": "0.10.27: Mute basılı tut → güç menüsü",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-phone.apk"
       ]
@@ -169,18 +169,18 @@
     {
       "id": "netmovies-tv",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1026,
+      "versionCode": 1027,
       "name": "NetMovies",
       "tagline": "Ev ağındaki NetMovies sunucusunu televizyonda izleyin.",
       "platform": "tv",
       "icon": "assets/netmovies-tv.svg",
       "screenshots": [],
-      "version": "0.10.26",
-      "releaseDate": "2026-12-09",
-      "sizeBytes": 9172825,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.26/netmovies-tv-0.10.26.apk",
-      "sha256": "3fd20f7f89a3f6199be29e1d19bf3e67bdfd648b08998ad55fbe60bf00ada450",
-      "notes": "0.10.26: uygulamadan çıkınca ses durur",
+      "version": "0.10.27",
+      "releaseDate": "2026-12-10",
+      "sizeBytes": 9173951,
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.27/netmovies-tv-0.10.27.apk",
+      "sha256": "d5498f9ae5e36ef470f0c7caca1d377ab1a03a504b2caa0b86b2dda3ac8f825f",
+      "notes": "0.10.27: Mute basılı tut → güç menüsü",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-tv.apk"
       ]
