@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T20:31:14Z",
+  "updated": "2026-12-11T18:58:48Z",
   "apps": [
     {
       "id": "evaitec-ota-tv",
@@ -150,18 +150,18 @@
     {
       "id": "netmovies-phone",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1033,
+      "versionCode": 1041,
       "name": "NetMovies",
       "tagline": "Televizyonu telefondan sür: ara, seç, TV'de başlat.",
       "platform": "phone",
       "icon": "assets/netmovies-phone.svg",
       "screenshots": [],
-      "version": "0.10.33",
-      "releaseDate": "2026-12-10",
+      "version": "0.10.41",
+      "releaseDate": "2026-12-11",
       "sizeBytes": 9206719,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.33/netmovies-tv-0.10.33.apk",
-      "sha256": "039bfacd1591e70417415306a40c7212cea9eb01ffb1d4f71ee6e083ef458a2e",
-      "notes": "Kanal tuşu: basılı tut = bölüm değiştir, kısa basış boşta",
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.41/netmovies-tv-0.10.41.apk",
+      "sha256": "fd80a9366c3a60e715d51043e6781022b086768d3fe6465c8b3569cc48460e5b",
+      "notes": "Daha küçük menü, beyaz imleç noktası",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-phone.apk"
       ]
@@ -169,18 +169,18 @@
     {
       "id": "netmovies-tv",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1033,
+      "versionCode": 1041,
       "name": "NetMovies",
       "tagline": "Ev ağındaki NetMovies sunucusunu televizyonda izleyin.",
       "platform": "tv",
       "icon": "assets/netmovies-tv.svg",
       "screenshots": [],
-      "version": "0.10.33",
-      "releaseDate": "2026-12-10",
+      "version": "0.10.41",
+      "releaseDate": "2026-12-11",
       "sizeBytes": 9206719,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.33/netmovies-tv-0.10.33.apk",
-      "sha256": "039bfacd1591e70417415306a40c7212cea9eb01ffb1d4f71ee6e083ef458a2e",
-      "notes": "Kanal tuşu: basılı tut = bölüm değiştir, kısa basış boşta",
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.41/netmovies-tv-0.10.41.apk",
+      "sha256": "fd80a9366c3a60e715d51043e6781022b086768d3fe6465c8b3569cc48460e5b",
+      "notes": "Daha küçük menü, beyaz imleç noktası",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-tv.apk"
       ]
