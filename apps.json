@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T18:58:48Z",
+  "updated": "2026-12-12T09:34:23Z",
   "apps": [
     {
       "id": "evaitec-ota-tv",
@@ -150,18 +150,18 @@
     {
       "id": "netmovies-phone",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1041,
+      "versionCode": 1044,
       "name": "NetMovies",
       "tagline": "Televizyonu telefondan sür: ara, seç, TV'de başlat.",
       "platform": "phone",
       "icon": "assets/netmovies-phone.svg",
       "screenshots": [],
-      "version": "0.10.41",
-      "releaseDate": "2026-12-11",
+      "version": "0.10.44",
+      "releaseDate": "2026-12-12",
       "sizeBytes": 9206719,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.41/netmovies-tv-0.10.41.apk",
-      "sha256": "fd80a9366c3a60e715d51043e6781022b086768d3fe6465c8b3569cc48460e5b",
-      "notes": "Daha küçük menü, beyaz imleç noktası",
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.44/netmovies-tv-0.10.44.apk",
+      "sha256": "4e9570474aecc3cb0c421ba4023b4b299db60546711b3f51f63d26f4840cebad",
+      "notes": "Panel sekmesiz, sag ustte cark; arka planda oynat-duraklat tusu NetMoviesi acmiyor; dusuk cozunurluklu HDR kaynagi sona alinir",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-phone.apk"
       ]
@@ -169,18 +169,18 @@
     {
       "id": "netmovies-tv",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1041,
+      "versionCode": 1044,
       "name": "NetMovies",
       "tagline": "Ev ağındaki NetMovies sunucusunu televizyonda izleyin.",
       "platform": "tv",
       "icon": "assets/netmovies-tv.svg",
       "screenshots": [],
-      "version": "0.10.41",
-      "releaseDate": "2026-12-11",
+      "version": "0.10.44",
+      "releaseDate": "2026-12-12",
       "sizeBytes": 9206719,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.41/netmovies-tv-0.10.41.apk",
-      "sha256": "fd80a9366c3a60e715d51043e6781022b086768d3fe6465c8b3569cc48460e5b",
-      "notes": "Daha küçük menü, beyaz imleç noktası",
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.44/netmovies-tv-0.10.44.apk",
+      "sha256": "4e9570474aecc3cb0c421ba4023b4b299db60546711b3f51f63d26f4840cebad",
+      "notes": "Panel sekmesiz, sag ustte cark; arka planda oynat-duraklat tusu NetMoviesi acmiyor; dusuk cozunurluklu HDR kaynagi sona alinir",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-tv.apk"
       ]
