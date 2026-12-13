@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T09:34:23Z",
+  "updated": "2026-12-12T20:46:10Z",
   "apps": [
     {
       "id": "evaitec-ota-tv",
@@ -150,18 +150,18 @@
     {
       "id": "netmovies-phone",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1044,
+      "versionCode": 1052,
       "name": "NetMovies",
       "tagline": "Televizyonu telefondan sür: ara, seç, TV'de başlat.",
       "platform": "phone",
       "icon": "assets/netmovies-phone.svg",
       "screenshots": [],
-      "version": "0.10.44",
+      "version": "0.10.52",
       "releaseDate": "2026-12-12",
-      "sizeBytes": 9206719,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.44/netmovies-tv-0.10.44.apk",
-      "sha256": "4e9570474aecc3cb0c421ba4023b4b299db60546711b3f51f63d26f4840cebad",
-      "notes": "Panel sekmesiz, sag ustte cark; arka planda oynat-duraklat tusu NetMoviesi acmiyor; dusuk cozunurluklu HDR kaynagi sona alinir",
+      "sizeBytes": 9272255,
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.52/netmovies-tv-0.10.52.apk",
+      "sha256": "f4fb094f72583085b15c712f0d2945d6a8873103f7ea301d73feeadcde0cc71b",
+      "notes": "Bantsız: video yüzeyi kayar, üst bant kalkar",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-phone.apk"
       ]
@@ -169,18 +169,18 @@
     {
       "id": "netmovies-tv",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1044,
+      "versionCode": 1052,
       "name": "NetMovies",
       "tagline": "Ev ağındaki NetMovies sunucusunu televizyonda izleyin.",
       "platform": "tv",
       "icon": "assets/netmovies-tv.svg",
       "screenshots": [],
-      "version": "0.10.44",
+      "version": "0.10.52",
       "releaseDate": "2026-12-12",
-      "sizeBytes": 9206719,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.44/netmovies-tv-0.10.44.apk",
-      "sha256": "4e9570474aecc3cb0c421ba4023b4b299db60546711b3f51f63d26f4840cebad",
-      "notes": "Panel sekmesiz, sag ustte cark; arka planda oynat-duraklat tusu NetMoviesi acmiyor; dusuk cozunurluklu HDR kaynagi sona alinir",
+      "sizeBytes": 9272255,
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.52/netmovies-tv-0.10.52.apk",
+      "sha256": "f4fb094f72583085b15c712f0d2945d6a8873103f7ea301d73feeadcde0cc71b",
+      "notes": "Bantsız: video yüzeyi kayar, üst bant kalkar",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-tv.apk"
       ]
