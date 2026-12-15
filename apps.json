@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T15:54:06Z",
+  "updated": "2026-12-14T14:15:50Z",
   "apps": [
     {
       "id": "evaitec-ota-tv",
@@ -150,18 +150,18 @@
     {
       "id": "netmovies-phone",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1058,
+      "versionCode": 1063,
       "name": "NetMovies",
       "tagline": "Televizyonu telefondan sür: ara, seç, TV'de başlat.",
       "platform": "phone",
       "icon": "assets/netmovies-phone.svg",
       "screenshots": [],
-      "version": "0.10.58",
-      "releaseDate": "2026-12-13",
-      "sizeBytes": 9272255,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.58/netmovies-tv-0.10.58.apk",
-      "sha256": "e29c70059f1ef55a80c53fa4c58ac60572caeb6b4ccb6dae90939e2224852d1e",
-      "notes": "Bantsız/Yakınlaştır zoom TCL düzeltmesi",
+      "version": "0.10.63",
+      "releaseDate": "2026-12-14",
+      "sizeBytes": 9086461,
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-phone-v0.10.63/netmovies-phone-0.10.63.apk",
+      "sha256": "8455a4811734b3c5c345c97c6db0c17f65313b5079b638fe7842e9397be17668",
+      "notes": "0.10.63: ambiyans ışığı TV ile aynı kaynağı açar",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-phone.apk"
       ]
@@ -169,18 +169,18 @@
     {
       "id": "netmovies-tv",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1058,
+      "versionCode": 1063,
       "name": "NetMovies",
       "tagline": "Ev ağındaki NetMovies sunucusunu televizyonda izleyin.",
       "platform": "tv",
       "icon": "assets/netmovies-tv.svg",
       "screenshots": [],
-      "version": "0.10.58",
-      "releaseDate": "2026-12-13",
-      "sizeBytes": 9272255,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.58/netmovies-tv-0.10.58.apk",
-      "sha256": "e29c70059f1ef55a80c53fa4c58ac60572caeb6b4ccb6dae90939e2224852d1e",
-      "notes": "Bantsız/Yakınlaştır zoom TCL düzeltmesi",
+      "version": "0.10.63",
+      "releaseDate": "2026-12-14",
+      "sizeBytes": 9272259,
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.63/netmovies-tv-0.10.63.apk",
+      "sha256": "cb409711e8321b98730242c7cc6bf42141c7a4c252f21b1d31eeb58e081f37f0",
+      "notes": "0.10.63: ambiyans ışığı TV ile aynı kaynağı açar",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-tv.apk"
       ]
