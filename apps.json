@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T14:15:50Z",
+  "updated": "2026-12-15T19:56:20Z",
   "apps": [
     {
       "id": "evaitec-ota-tv",
@@ -150,18 +150,18 @@
     {
       "id": "netmovies-phone",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1063,
+      "versionCode": 1067,
       "name": "NetMovies",
       "tagline": "Televizyonu telefondan sür: ara, seç, TV'de başlat.",
       "platform": "phone",
       "icon": "assets/netmovies-phone.svg",
       "screenshots": [],
-      "version": "0.10.63",
-      "releaseDate": "2026-12-14",
+      "version": "0.10.67",
+      "releaseDate": "2026-12-15",
       "sizeBytes": 9086461,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-phone-v0.10.63/netmovies-phone-0.10.63.apk",
-      "sha256": "8455a4811734b3c5c345c97c6db0c17f65313b5079b638fe7842e9397be17668",
-      "notes": "0.10.63: ambiyans ışığı TV ile aynı kaynağı açar",
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-phone-v0.10.67/netmovies-phone-0.10.67.apk",
+      "sha256": "694d726c00fbca7f2979105c15cfcea581e44cbe2dedbfb2e32b9f976b4125c7",
+      "notes": "YouTube kanalları en yeni üstte",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-phone.apk"
       ]
@@ -169,18 +169,18 @@
     {
       "id": "netmovies-tv",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1063,
+      "versionCode": 1067,
       "name": "NetMovies",
       "tagline": "Ev ağındaki NetMovies sunucusunu televizyonda izleyin.",
       "platform": "tv",
       "icon": "assets/netmovies-tv.svg",
       "screenshots": [],
-      "version": "0.10.63",
-      "releaseDate": "2026-12-14",
-      "sizeBytes": 9272259,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.63/netmovies-tv-0.10.63.apk",
-      "sha256": "cb409711e8321b98730242c7cc6bf42141c7a4c252f21b1d31eeb58e081f37f0",
-      "notes": "0.10.63: ambiyans ışığı TV ile aynı kaynağı açar",
+      "version": "0.10.67",
+      "releaseDate": "2026-12-15",
+      "sizeBytes": 9272255,
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.67/netmovies-tv-0.10.67.apk",
+      "sha256": "4db8cf4a8109bdc948aa0b740a79493623684cf79d70060ebdbe6b5e2e2521fc",
+      "notes": "YouTube kanalları en yeni üstte",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-tv.apk"
       ]
