@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T06:34:05Z",
+  "updated": "2026-12-17T13:38:25Z",
   "apps": [
     {
       "id": "evaitec-ota-tv",
@@ -150,18 +150,18 @@
     {
       "id": "netmovies-phone",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1072,
+      "versionCode": 1074,
       "name": "NetMovies",
       "tagline": "Televizyonu telefondan sür: ara, seç, TV'de başlat.",
       "platform": "phone",
       "icon": "assets/netmovies-phone.svg",
       "screenshots": [],
-      "version": "0.10.72",
+      "version": "0.10.74",
       "releaseDate": "2026-12-17",
-      "sizeBytes": 9086461,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-phone-v0.10.72/netmovies-phone-0.10.72.apk",
-      "sha256": "7abca344957fbe72c5b39bda4b25365431abed98ac5663966b170ba2f1f947f6",
-      "notes": "Devam Et: bitmiş bölümde sıradaki bölüm açılır",
+      "sizeBytes": 9086457,
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-phone-v0.10.74/netmovies-phone-0.10.74.apk",
+      "sha256": "fdf941aeb574a6de5bf9f36bc2670d7b9d4394842a0884054186a100b8d8a821",
+      "notes": "Dublaj takılınca İngilizceye düşmez; elle kaynak seçimi konumu korur",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-phone.apk"
       ]
@@ -169,18 +169,18 @@
     {
       "id": "netmovies-tv",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1072,
+      "versionCode": 1074,
       "name": "NetMovies",
       "tagline": "Ev ağındaki NetMovies sunucusunu televizyonda izleyin.",
       "platform": "tv",
       "icon": "assets/netmovies-tv.svg",
       "screenshots": [],
-      "version": "0.10.72",
+      "version": "0.10.74",
       "releaseDate": "2026-12-17",
       "sizeBytes": 9272255,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.72/netmovies-tv-0.10.72.apk",
-      "sha256": "b06521cf690f9dd2351ab6ad72e113a15bb2e16f80ba6f13c0de54e73822bd9e",
-      "notes": "Devam Et: bitmiş bölümde sıradaki bölüm açılır",
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.74/netmovies-tv-0.10.74.apk",
+      "sha256": "cda1e9e980669b9f0172baff971e79fca46b2e88294eac29177802b07d0a55aa",
+      "notes": "Dublaj takılınca İngilizceye düşmez; elle kaynak seçimi konumu korur",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-tv.apk"
       ]
