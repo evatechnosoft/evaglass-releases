@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T13:29:52Z",
+  "updated": "2026-12-19T16:21:48Z",
   "apps": [
     {
       "id": "evaitec-ota-tv",
@@ -150,18 +150,18 @@
     {
       "id": "netmovies-phone",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1076,
+      "versionCode": 1078,
       "name": "NetMovies",
       "tagline": "Televizyonu telefondan sür: ara, seç, TV'de başlat.",
       "platform": "phone",
       "icon": "assets/netmovies-phone.svg",
       "screenshots": [],
-      "version": "0.10.76",
-      "releaseDate": "2026-12-18",
+      "version": "0.10.78",
+      "releaseDate": "2026-12-19",
       "sizeBytes": 9086461,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-phone-v0.10.76/netmovies-phone-0.10.76.apk",
-      "sha256": "d3eaacdd2a6deaf57c0704ec28a46182bc9da87c2892d285030719a7e1d09249",
-      "notes": "YouTube sesi 48k yerine 128k AAC",
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-phone-v0.10.78/netmovies-phone-0.10.78.apk",
+      "sha256": "4cf51c3b11a607a06542c7e874340aa1d039e4b8e9598eeedc9af3f4e4ca3592",
+      "notes": "Dublaj bulunursa ilk 3 dk içinde dublaja geçer",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-phone.apk"
       ]
@@ -169,18 +169,18 @@
     {
       "id": "netmovies-tv",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1076,
+      "versionCode": 1078,
       "name": "NetMovies",
       "tagline": "Ev ağındaki NetMovies sunucusunu televizyonda izleyin.",
       "platform": "tv",
       "icon": "assets/netmovies-tv.svg",
       "screenshots": [],
-      "version": "0.10.76",
-      "releaseDate": "2026-12-18",
+      "version": "0.10.78",
+      "releaseDate": "2026-12-19",
       "sizeBytes": 9272255,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.76/netmovies-tv-0.10.76.apk",
-      "sha256": "bcf753a245e7d4d584ea94e1ead18c79376ae527995d514eed98576c230a5738",
-      "notes": "YouTube sesi 48k yerine 128k AAC",
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.78/netmovies-tv-0.10.78.apk",
+      "sha256": "6eb8e80a86029809aaf718f3bbd678d5f94a77aab9d0193ec009f3fff9ca05c5",
+      "notes": "Dublaj bulunursa ilk 3 dk içinde dublaja geçer",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-tv.apk"
       ]
