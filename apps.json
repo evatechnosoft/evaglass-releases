@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T11:54:59Z",
+  "updated": "2026-12-21T16:39:07Z",
   "apps": [
     {
       "id": "evaitec-ota-tv",
@@ -150,18 +150,18 @@
     {
       "id": "netmovies-phone",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1079,
+      "versionCode": 1080,
       "name": "NetMovies",
       "tagline": "Televizyonu telefondan sür: ara, seç, TV'de başlat.",
       "platform": "phone",
       "icon": "assets/netmovies-phone.svg",
       "screenshots": [],
-      "version": "0.10.79",
-      "releaseDate": "2026-12-20",
-      "sizeBytes": 9086457,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-phone-v0.10.79/netmovies-phone-0.10.79.apk",
-      "sha256": "ac6b7d1bed89ba1f5a73e0820c125253261e4de4b322e26f70bbbaa8bbc59f69",
-      "notes": "YouTube kartında OK basılı tut: favori / takip / izlenecek menüsü",
+      "version": "0.10.80",
+      "releaseDate": "2026-12-21",
+      "sizeBytes": 9086461,
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-phone-v0.10.80/netmovies-phone-0.10.80.apk",
+      "sha256": "3e2d92cb3795abef336b3422d9a16a885cf82d63c41d9c96364daf0da8d79ab3",
+      "notes": "Türkçe seste altyazı artık açılmaz (çoklu ses kaynakları)",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-phone.apk"
       ]
@@ -169,18 +169,18 @@
     {
       "id": "netmovies-tv",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1079,
+      "versionCode": 1080,
       "name": "NetMovies",
       "tagline": "Ev ağındaki NetMovies sunucusunu televizyonda izleyin.",
       "platform": "tv",
       "icon": "assets/netmovies-tv.svg",
       "screenshots": [],
-      "version": "0.10.79",
-      "releaseDate": "2026-12-20",
+      "version": "0.10.80",
+      "releaseDate": "2026-12-21",
       "sizeBytes": 9288639,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.79/netmovies-tv-0.10.79.apk",
-      "sha256": "3473cd818f4659217505b4b83f3dedb613ec461b458caf92f005cf1b19081a7c",
-      "notes": "YouTube kartında OK basılı tut: favori / takip / izlenecek menüsü",
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.80/netmovies-tv-0.10.80.apk",
+      "sha256": "196de62c7053df05e6a23f344278a9f685d3685b30362cc19e7e7c28b1945ae3",
+      "notes": "Türkçe seste altyazı artık açılmaz (çoklu ses kaynakları)",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-tv.apk"
       ]
