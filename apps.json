@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T16:39:07Z",
+  "updated": "2026-12-22T11:38:10Z",
   "apps": [
     {
       "id": "evaitec-ota-tv",
@@ -150,18 +150,18 @@
     {
       "id": "netmovies-phone",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1080,
+      "versionCode": 1082,
       "name": "NetMovies",
       "tagline": "Televizyonu telefondan sür: ara, seç, TV'de başlat.",
       "platform": "phone",
       "icon": "assets/netmovies-phone.svg",
       "screenshots": [],
-      "version": "0.10.80",
-      "releaseDate": "2026-12-21",
-      "sizeBytes": 9086461,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-phone-v0.10.80/netmovies-phone-0.10.80.apk",
-      "sha256": "3e2d92cb3795abef336b3422d9a16a885cf82d63c41d9c96364daf0da8d79ab3",
-      "notes": "Türkçe seste altyazı artık açılmaz (çoklu ses kaynakları)",
+      "version": "0.10.82",
+      "releaseDate": "2026-12-22",
+      "sizeBytes": 9086457,
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-phone-v0.10.82/netmovies-phone-0.10.82.apk",
+      "sha256": "d7217b6cde5d7468f8ad5ee9b15d996568b0f05c4317172b3839f9e04fc57714",
+      "notes": "Ağ takılınca konum korunur",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-phone.apk"
       ]
@@ -169,18 +169,18 @@
     {
       "id": "netmovies-tv",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1080,
+      "versionCode": 1082,
       "name": "NetMovies",
       "tagline": "Ev ağındaki NetMovies sunucusunu televizyonda izleyin.",
       "platform": "tv",
       "icon": "assets/netmovies-tv.svg",
       "screenshots": [],
-      "version": "0.10.80",
-      "releaseDate": "2026-12-21",
+      "version": "0.10.82",
+      "releaseDate": "2026-12-22",
       "sizeBytes": 9288639,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.80/netmovies-tv-0.10.80.apk",
-      "sha256": "196de62c7053df05e6a23f344278a9f685d3685b30362cc19e7e7c28b1945ae3",
-      "notes": "Türkçe seste altyazı artık açılmaz (çoklu ses kaynakları)",
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.82/netmovies-tv-0.10.82.apk",
+      "sha256": "86f4b595ea286e79063062e47093b5f36e8e612c15f1b643f531ffe79c37897e",
+      "notes": "Ağ takılınca konum korunur",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-tv.apk"
       ]
