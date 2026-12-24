@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T14:59:39Z",
+  "updated": "2026-12-24T17:36:00Z",
   "apps": [
     {
       "id": "evaitec-ota-tv",
@@ -150,18 +150,18 @@
     {
       "id": "netmovies-phone",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1084,
+      "versionCode": 1085,
       "name": "NetMovies",
       "tagline": "Televizyonu telefondan sür: ara, seç, TV'de başlat.",
       "platform": "phone",
       "icon": "assets/netmovies-phone.svg",
       "screenshots": [],
-      "version": "0.10.84",
+      "version": "0.10.85",
       "releaseDate": "2026-12-24",
-      "sizeBytes": 9053689,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-phone-v0.10.84/netmovies-phone-0.10.84.apk",
-      "sha256": "216fea631da48b5cf2234cda7e2c90c6badb96601241f65a97d30050ce8da6ca",
-      "notes": "Ses geri dönüşte yükselmiyor; açılışta en fazla 3",
+      "sizeBytes": 9053693,
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-phone-v0.10.85/netmovies-phone-0.10.85.apk",
+      "sha256": "aef0d56c3f517c4caa64e01127b1f111f6d518ca03b36c986210532220070429",
+      "notes": "Ajandadan bölüm doğrudan açılır",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-phone.apk"
       ]
@@ -169,18 +169,18 @@
     {
       "id": "netmovies-tv",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1084,
+      "versionCode": 1085,
       "name": "NetMovies",
       "tagline": "Ev ağındaki NetMovies sunucusunu televizyonda izleyin.",
       "platform": "tv",
       "icon": "assets/netmovies-tv.svg",
       "screenshots": [],
-      "version": "0.10.84",
+      "version": "0.10.85",
       "releaseDate": "2026-12-24",
       "sizeBytes": 9239487,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.84/netmovies-tv-0.10.84.apk",
-      "sha256": "b8dacc136502a0b365c94de53b7c70d84d23cd4aeb3203adbf1d53d7065e55fe",
-      "notes": "Ses geri dönüşte yükselmiyor; açılışta en fazla 3",
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.85/netmovies-tv-0.10.85.apk",
+      "sha256": "454bd3c2e69fcedb4f72743c1ac91ed06f442205a83a478c51467d7f7b682da5",
+      "notes": "Ajandadan bölüm doğrudan açılır",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-tv.apk"
       ]
