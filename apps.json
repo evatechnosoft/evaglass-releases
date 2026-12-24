@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T07:16:56Z",
+  "updated": "2026-12-24T14:59:39Z",
   "apps": [
     {
       "id": "evaitec-ota-tv",
@@ -150,18 +150,18 @@
     {
       "id": "netmovies-phone",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1083,
+      "versionCode": 1084,
       "name": "NetMovies",
       "tagline": "Televizyonu telefondan sür: ara, seç, TV'de başlat.",
       "platform": "phone",
       "icon": "assets/netmovies-phone.svg",
       "screenshots": [],
-      "version": "0.10.83",
+      "version": "0.10.84",
       "releaseDate": "2026-12-24",
-      "sizeBytes": 9053693,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-phone-v0.10.83/netmovies-phone-0.10.83.apk",
-      "sha256": "8221c0248d1cf702167445d4f0bf0162400b984112504935ad6443087d24e044",
-      "notes": "Ayarlar tek ızgara: Görüntü · Kaynak · Ses · Altyazı",
+      "sizeBytes": 9053689,
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-phone-v0.10.84/netmovies-phone-0.10.84.apk",
+      "sha256": "216fea631da48b5cf2234cda7e2c90c6badb96601241f65a97d30050ce8da6ca",
+      "notes": "Ses geri dönüşte yükselmiyor; açılışta en fazla 3",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-phone.apk"
       ]
@@ -169,18 +169,18 @@
     {
       "id": "netmovies-tv",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1083,
+      "versionCode": 1084,
       "name": "NetMovies",
       "tagline": "Ev ağındaki NetMovies sunucusunu televizyonda izleyin.",
       "platform": "tv",
       "icon": "assets/netmovies-tv.svg",
       "screenshots": [],
-      "version": "0.10.83",
+      "version": "0.10.84",
       "releaseDate": "2026-12-24",
       "sizeBytes": 9239487,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.83/netmovies-tv-0.10.83.apk",
-      "sha256": "55012efb3f1a04338d5be81d00ddf163068db9895cb626c934d5a38c5c212220",
-      "notes": "Ayarlar tek ızgara: Görüntü · Kaynak · Ses · Altyazı",
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.84/netmovies-tv-0.10.84.apk",
+      "sha256": "b8dacc136502a0b365c94de53b7c70d84d23cd4aeb3203adbf1d53d7065e55fe",
+      "notes": "Ses geri dönüşte yükselmiyor; açılışta en fazla 3",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-tv.apk"
       ]
