@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T11:38:10Z",
+  "updated": "2026-12-24T07:16:56Z",
   "apps": [
     {
       "id": "evaitec-ota-tv",
@@ -150,18 +150,18 @@
     {
       "id": "netmovies-phone",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1082,
+      "versionCode": 1083,
       "name": "NetMovies",
       "tagline": "Televizyonu telefondan sür: ara, seç, TV'de başlat.",
       "platform": "phone",
       "icon": "assets/netmovies-phone.svg",
       "screenshots": [],
-      "version": "0.10.82",
-      "releaseDate": "2026-12-22",
-      "sizeBytes": 9086457,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-phone-v0.10.82/netmovies-phone-0.10.82.apk",
-      "sha256": "d7217b6cde5d7468f8ad5ee9b15d996568b0f05c4317172b3839f9e04fc57714",
-      "notes": "Ağ takılınca konum korunur",
+      "version": "0.10.83",
+      "releaseDate": "2026-12-24",
+      "sizeBytes": 9053693,
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-phone-v0.10.83/netmovies-phone-0.10.83.apk",
+      "sha256": "8221c0248d1cf702167445d4f0bf0162400b984112504935ad6443087d24e044",
+      "notes": "Ayarlar tek ızgara: Görüntü · Kaynak · Ses · Altyazı",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-phone.apk"
       ]
@@ -169,18 +169,18 @@
     {
       "id": "netmovies-tv",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1082,
+      "versionCode": 1083,
       "name": "NetMovies",
       "tagline": "Ev ağındaki NetMovies sunucusunu televizyonda izleyin.",
       "platform": "tv",
       "icon": "assets/netmovies-tv.svg",
       "screenshots": [],
-      "version": "0.10.82",
-      "releaseDate": "2026-12-22",
-      "sizeBytes": 9288639,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.82/netmovies-tv-0.10.82.apk",
-      "sha256": "86f4b595ea286e79063062e47093b5f36e8e612c15f1b643f531ffe79c37897e",
-      "notes": "Ağ takılınca konum korunur",
+      "version": "0.10.83",
+      "releaseDate": "2026-12-24",
+      "sizeBytes": 9239487,
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.83/netmovies-tv-0.10.83.apk",
+      "sha256": "55012efb3f1a04338d5be81d00ddf163068db9895cb626c934d5a38c5c212220",
+      "notes": "Ayarlar tek ızgara: Görüntü · Kaynak · Ses · Altyazı",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-tv.apk"
       ]
