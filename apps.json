@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T12:37:52Z",
+  "updated": "2026-12-29T19:02:01Z",
   "apps": [
     {
       "id": "evaitec-ota-tv",
@@ -118,33 +118,33 @@
     {
       "id": "wellness-phone",
       "packageName": "com.evaitec.wellness",
-      "versionCode": 4700,
+      "versionCode": 4600,
       "name": "Wellness",
       "tagline": "Kilo, protein, antrenman ve saat verisi tek gunlukte; Eva sorar, sen onaylarsin.",
       "platform": "phone",
       "icon": "assets/wellness.svg",
       "screenshots": [],
-      "version": "0.47.0",
-      "releaseDate": "2026-12-30",
-      "sizeBytes": 25679133,
-      "sha256": "1dec60ad66558b41f956d10fade5594fa832e11bd51a313cfbbf3235cc9fec13",
-      "downloadUrl": "https://fit.evaitec.com/ota/wellness-0.47.0.apk",
+      "version": "0.46.0",
+      "releaseDate": "2026-10-14",
+      "sizeBytes": 25283150,
+      "sha256": "f98d61f031ea85a0470820ff2ceac4a096a472b2fca8925927350a24c04cada1",
+      "downloadUrl": "https://fit.evaitec.com/ota/wellness-0.46.0.apk",
       "notes": "Android 8+. Giris adresi https://fit.evaitec.com — Ayar > Sunucu alanina yalnizca token girilir. Health Connect izinleri telefon ayarlarindan verilir."
     },
     {
       "id": "wellness-wear",
       "packageName": "com.evaitec.wellness",
-      "versionCode": 4700,
+      "versionCode": 4600,
       "name": "Wellness Saat",
       "tagline": "Adim, nabiz ve antrenmani bilekten toplar; telefonla ayni gunluge yazar.",
       "platform": "watch",
       "icon": "assets/wellness.svg",
       "screenshots": [],
-      "version": "0.47.0",
-      "releaseDate": "2026-12-30",
+      "version": "0.46.0",
+      "releaseDate": "2026-10-14",
       "sizeBytes": 1646315,
-      "sha256": "741370fd4424966f65e0bb88210256b2501a7c2c9a5e0c8e785533b0204c08c9",
-      "downloadUrl": "https://fit.evaitec.com/ota/wellness-wear-0.47.0.apk",
+      "sha256": "94c3b8c531edad302dcc8d4e44763a8eed46787609e4cd25a49b856a9356061f",
+      "downloadUrl": "https://fit.evaitec.com/ota/wellness-wear-0.46.0.apk",
       "notes": "Bu dosyayi telefona kurmayin; telefon uygulamasiyla ayni paket adini tasir."
     },
     {
