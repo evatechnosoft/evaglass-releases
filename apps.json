@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T18:07:03Z",
+  "updated": "2026-12-30T18:38:56Z",
   "apps": [
     {
       "id": "evaitec-ota-tv",
@@ -118,33 +118,33 @@
     {
       "id": "wellness-phone",
       "packageName": "com.evaitec.wellness",
-      "versionCode": 4800,
+      "versionCode": 4900,
       "name": "Wellness",
       "tagline": "Kilo, protein, antrenman ve saat verisi tek gunlukte; Eva sorar, sen onaylarsin.",
       "platform": "phone",
       "icon": "assets/wellness.svg",
       "screenshots": [],
-      "version": "0.48.0",
+      "version": "0.49.0",
       "releaseDate": "2026-12-30",
       "sizeBytes": 27931868,
-      "sha256": "f1a777fb542efbb841c89fb7220696899f4ffcbc97139cc182054352f5f4b1ba",
-      "downloadUrl": "https://fit.evaitec.com/ota/wellness-0.48.0.apk",
+      "sha256": "2993568273d09b4e1ed49da3efd40abeb4743109347fe7fe2c9e3fdea67f89e1",
+      "downloadUrl": "https://fit.evaitec.com/ota/wellness-0.49.0.apk",
       "notes": "Android 8+. Giris adresi https://fit.evaitec.com — Ayar > Sunucu alanina yalnizca token girilir. Health Connect izinleri telefon ayarlarindan verilir."
     },
     {
       "id": "wellness-wear",
       "packageName": "com.evaitec.wellness",
-      "versionCode": 4800,
+      "versionCode": 4900,
       "name": "Wellness Saat",
       "tagline": "Adim, nabiz ve antrenmani bilekten toplar; telefonla ayni gunluge yazar.",
       "platform": "watch",
       "icon": "assets/wellness.svg",
       "screenshots": [],
-      "version": "0.48.0",
+      "version": "0.49.0",
       "releaseDate": "2026-12-30",
-      "sizeBytes": 3289388,
-      "sha256": "6d34eb498dfec547df981b0ac0d23ec5a91baf79d7d36a6bb371e63daa298a2a",
-      "downloadUrl": "https://fit.evaitec.com/ota/wellness-wear-0.48.0.apk",
+      "sizeBytes": 3295760,
+      "sha256": "05c37f3dcf7d86c2202ce8632f092a15329276a8bb3000b58d4d5984fe49a351",
+      "downloadUrl": "https://fit.evaitec.com/ota/wellness-wear-0.49.0.apk",
       "notes": "Bu dosyayi telefona kurmayin; telefon uygulamasiyla ayni paket adini tasir."
     },
     {
