@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T18:38:56Z",
+  "updated": "2026-12-30T19:17:06Z",
   "apps": [
     {
       "id": "evaitec-ota-tv",
@@ -118,33 +118,33 @@
     {
       "id": "wellness-phone",
       "packageName": "com.evaitec.wellness",
-      "versionCode": 4900,
+      "versionCode": 5000,
       "name": "Wellness",
       "tagline": "Kilo, protein, antrenman ve saat verisi tek gunlukte; Eva sorar, sen onaylarsin.",
       "platform": "phone",
       "icon": "assets/wellness.svg",
       "screenshots": [],
-      "version": "0.49.0",
+      "version": "0.50.0",
       "releaseDate": "2026-12-30",
-      "sizeBytes": 27931868,
-      "sha256": "2993568273d09b4e1ed49da3efd40abeb4743109347fe7fe2c9e3fdea67f89e1",
-      "downloadUrl": "https://fit.evaitec.com/ota/wellness-0.49.0.apk",
+      "sizeBytes": 27931864,
+      "sha256": "ffc0f6f7f94dc0f873d05a2adb60095d3b90b8ea2a291c9489d9e3db77ee74bd",
+      "downloadUrl": "https://fit.evaitec.com/ota/wellness-0.50.0.apk",
       "notes": "Android 8+. Giris adresi https://fit.evaitec.com — Ayar > Sunucu alanina yalnizca token girilir. Health Connect izinleri telefon ayarlarindan verilir."
     },
     {
       "id": "wellness-wear",
       "packageName": "com.evaitec.wellness",
-      "versionCode": 4900,
+      "versionCode": 5000,
       "name": "Wellness Saat",
       "tagline": "Adim, nabiz ve antrenmani bilekten toplar; telefonla ayni gunluge yazar.",
       "platform": "watch",
       "icon": "assets/wellness.svg",
       "screenshots": [],
-      "version": "0.49.0",
+      "version": "0.50.0",
       "releaseDate": "2026-12-30",
-      "sizeBytes": 3295760,
-      "sha256": "05c37f3dcf7d86c2202ce8632f092a15329276a8bb3000b58d4d5984fe49a351",
-      "downloadUrl": "https://fit.evaitec.com/ota/wellness-wear-0.49.0.apk",
+      "sizeBytes": 4054711,
+      "sha256": "467dc57b9260507875350f799e5b0d1c6f2c26020c0ca62778580981f06c60f0",
+      "downloadUrl": "https://fit.evaitec.com/ota/wellness-wear-0.50.0.apk",
       "notes": "Bu dosyayi telefona kurmayin; telefon uygulamasiyla ayni paket adini tasir."
     },
     {
